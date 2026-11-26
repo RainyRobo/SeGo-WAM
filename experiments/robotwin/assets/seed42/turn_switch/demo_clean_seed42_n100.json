@@ -1,0 +1,706 @@
+{
+  "task": "turn_switch",
+  "phase": "clean",
+  "episodes": [
+    {
+      "seed": 4300001,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300003,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300004,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300005,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300006,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300007,
+      "info": {
+        "{A}": "056_switch/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300009,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300010,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300011,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300012,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300013,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300014,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300015,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300016,
+      "info": {
+        "{A}": "056_switch/base3",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300017,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300018,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300019,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300020,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300021,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300022,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300023,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300025,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300026,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300028,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300029,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300030,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300031,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300032,
+      "info": {
+        "{A}": "056_switch/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300033,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300035,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300036,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300037,
+      "info": {
+        "{A}": "056_switch/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300038,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300039,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300040,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300041,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300042,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300043,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300044,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300046,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300047,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300048,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300052,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300053,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300054,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300055,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300056,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300057,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300059,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300060,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300061,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300062,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300063,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300064,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300066,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300068,
+      "info": {
+        "{A}": "056_switch/base3",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300069,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300070,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300071,
+      "info": {
+        "{A}": "056_switch/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300072,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300073,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300074,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300075,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300076,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300078,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300079,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300080,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300081,
+      "info": {
+        "{A}": "056_switch/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300082,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300083,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300084,
+      "info": {
+        "{A}": "056_switch/base3",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300085,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300086,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300087,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300088,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300089,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300090,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300091,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300093,
+      "info": {
+        "{A}": "056_switch/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300094,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300095,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300096,
+      "info": {
+        "{A}": "056_switch/base5",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300097,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300098,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300099,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300100,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300101,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300103,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300104,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300105,
+      "info": {
+        "{A}": "056_switch/base6",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300106,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300107,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300109,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300110,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300111,
+      "info": {
+        "{A}": "056_switch/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300112,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300113,
+      "info": {
+        "{A}": "056_switch/base3",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300114,
+      "info": {
+        "{A}": "056_switch/base7",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300115,
+      "info": {
+        "{A}": "056_switch/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300116,
+      "info": {
+        "{A}": "056_switch/base1",
+        "{a}": "right"
+      }
+    }
+  ]
+}

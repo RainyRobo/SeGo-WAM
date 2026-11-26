@@ -1,0 +1,706 @@
+{
+  "task": "pick_diverse_bottles",
+  "phase": "clean",
+  "episodes": [
+    {
+      "seed": 4300001,
+      "info": {
+        "{A}": "001_bottle/base14",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300003,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300004,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300005,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base18"
+      }
+    },
+    {
+      "seed": 4300006,
+      "info": {
+        "{A}": "001_bottle/base11",
+        "{B}": "001_bottle/base5"
+      }
+    },
+    {
+      "seed": 4300007,
+      "info": {
+        "{A}": "001_bottle/base8",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300009,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base15"
+      }
+    },
+    {
+      "seed": 4300010,
+      "info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300011,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base14"
+      }
+    },
+    {
+      "seed": 4300012,
+      "info": {
+        "{A}": "001_bottle/base16",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300013,
+      "info": {
+        "{A}": "001_bottle/base10",
+        "{B}": "001_bottle/base13"
+      }
+    },
+    {
+      "seed": 4300014,
+      "info": {
+        "{A}": "001_bottle/base15",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300018,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base4"
+      }
+    },
+    {
+      "seed": 4300021,
+      "info": {
+        "{A}": "001_bottle/base12",
+        "{B}": "001_bottle/base2"
+      }
+    },
+    {
+      "seed": 4300022,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base5"
+      }
+    },
+    {
+      "seed": 4300025,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300028,
+      "info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base11"
+      }
+    },
+    {
+      "seed": 4300029,
+      "info": {
+        "{A}": "001_bottle/base8",
+        "{B}": "001_bottle/base11"
+      }
+    },
+    {
+      "seed": 4300031,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300036,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300037,
+      "info": {
+        "{A}": "001_bottle/base11",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300038,
+      "info": {
+        "{A}": "001_bottle/base0",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300040,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300041,
+      "info": {
+        "{A}": "001_bottle/base10",
+        "{B}": "001_bottle/base2"
+      }
+    },
+    {
+      "seed": 4300043,
+      "info": {
+        "{A}": "001_bottle/base11",
+        "{B}": "001_bottle/base9"
+      }
+    },
+    {
+      "seed": 4300045,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base13"
+      }
+    },
+    {
+      "seed": 4300046,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base11"
+      }
+    },
+    {
+      "seed": 4300047,
+      "info": {
+        "{A}": "001_bottle/base15",
+        "{B}": "001_bottle/base13"
+      }
+    },
+    {
+      "seed": 4300048,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base6"
+      }
+    },
+    {
+      "seed": 4300052,
+      "info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base4"
+      }
+    },
+    {
+      "seed": 4300053,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300054,
+      "info": {
+        "{A}": "001_bottle/base15",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300058,
+      "info": {
+        "{A}": "001_bottle/base17",
+        "{B}": "001_bottle/base13"
+      }
+    },
+    {
+      "seed": 4300059,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base3"
+      }
+    },
+    {
+      "seed": 4300061,
+      "info": {
+        "{A}": "001_bottle/base14",
+        "{B}": "001_bottle/base13"
+      }
+    },
+    {
+      "seed": 4300062,
+      "info": {
+        "{A}": "001_bottle/base7",
+        "{B}": "001_bottle/base15"
+      }
+    },
+    {
+      "seed": 4300065,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base4"
+      }
+    },
+    {
+      "seed": 4300066,
+      "info": {
+        "{A}": "001_bottle/base0",
+        "{B}": "001_bottle/base14"
+      }
+    },
+    {
+      "seed": 4300069,
+      "info": {
+        "{A}": "001_bottle/base8",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300072,
+      "info": {
+        "{A}": "001_bottle/base0",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300075,
+      "info": {
+        "{A}": "001_bottle/base12",
+        "{B}": "001_bottle/base5"
+      }
+    },
+    {
+      "seed": 4300077,
+      "info": {
+        "{A}": "001_bottle/base18",
+        "{B}": "001_bottle/base13"
+      }
+    },
+    {
+      "seed": 4300078,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300080,
+      "info": {
+        "{A}": "001_bottle/base9",
+        "{B}": "001_bottle/base3"
+      }
+    },
+    {
+      "seed": 4300083,
+      "info": {
+        "{A}": "001_bottle/base14",
+        "{B}": "001_bottle/base13"
+      }
+    },
+    {
+      "seed": 4300085,
+      "info": {
+        "{A}": "001_bottle/base12",
+        "{B}": "001_bottle/base6"
+      }
+    },
+    {
+      "seed": 4300086,
+      "info": {
+        "{A}": "001_bottle/base15",
+        "{B}": "001_bottle/base14"
+      }
+    },
+    {
+      "seed": 4300087,
+      "info": {
+        "{A}": "001_bottle/base1",
+        "{B}": "001_bottle/base7"
+      }
+    },
+    {
+      "seed": 4300090,
+      "info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300091,
+      "info": {
+        "{A}": "001_bottle/base14",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300092,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base11"
+      }
+    },
+    {
+      "seed": 4300093,
+      "info": {
+        "{A}": "001_bottle/base3",
+        "{B}": "001_bottle/base9"
+      }
+    },
+    {
+      "seed": 4300094,
+      "info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base7"
+      }
+    },
+    {
+      "seed": 4300095,
+      "info": {
+        "{A}": "001_bottle/base9",
+        "{B}": "001_bottle/base2"
+      }
+    },
+    {
+      "seed": 4300096,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base14"
+      }
+    },
+    {
+      "seed": 4300097,
+      "info": {
+        "{A}": "001_bottle/base15",
+        "{B}": "001_bottle/base4"
+      }
+    },
+    {
+      "seed": 4300098,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base13"
+      }
+    },
+    {
+      "seed": 4300104,
+      "info": {
+        "{A}": "001_bottle/base15",
+        "{B}": "001_bottle/base5"
+      }
+    },
+    {
+      "seed": 4300105,
+      "info": {
+        "{A}": "001_bottle/base6",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300108,
+      "info": {
+        "{A}": "001_bottle/base18",
+        "{B}": "001_bottle/base6"
+      }
+    },
+    {
+      "seed": 4300109,
+      "info": {
+        "{A}": "001_bottle/base0",
+        "{B}": "001_bottle/base9"
+      }
+    },
+    {
+      "seed": 4300111,
+      "info": {
+        "{A}": "001_bottle/base8",
+        "{B}": "001_bottle/base14"
+      }
+    },
+    {
+      "seed": 4300114,
+      "info": {
+        "{A}": "001_bottle/base7",
+        "{B}": "001_bottle/base3"
+      }
+    },
+    {
+      "seed": 4300115,
+      "info": {
+        "{A}": "001_bottle/base11",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300117,
+      "info": {
+        "{A}": "001_bottle/base7",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300118,
+      "info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base15"
+      }
+    },
+    {
+      "seed": 4300119,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base4"
+      }
+    },
+    {
+      "seed": 4300122,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base2"
+      }
+    },
+    {
+      "seed": 4300124,
+      "info": {
+        "{A}": "001_bottle/base18",
+        "{B}": "001_bottle/base2"
+      }
+    },
+    {
+      "seed": 4300128,
+      "info": {
+        "{A}": "001_bottle/base15",
+        "{B}": "001_bottle/base14"
+      }
+    },
+    {
+      "seed": 4300136,
+      "info": {
+        "{A}": "001_bottle/base0",
+        "{B}": "001_bottle/base5"
+      }
+    },
+    {
+      "seed": 4300141,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base11"
+      }
+    },
+    {
+      "seed": 4300142,
+      "info": {
+        "{A}": "001_bottle/base10",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300146,
+      "info": {
+        "{A}": "001_bottle/base8",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300147,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300149,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base11"
+      }
+    },
+    {
+      "seed": 4300150,
+      "info": {
+        "{A}": "001_bottle/base10",
+        "{B}": "001_bottle/base4"
+      }
+    },
+    {
+      "seed": 4300153,
+      "info": {
+        "{A}": "001_bottle/base11",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300154,
+      "info": {
+        "{A}": "001_bottle/base7",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300155,
+      "info": {
+        "{A}": "001_bottle/base10",
+        "{B}": "001_bottle/base9"
+      }
+    },
+    {
+      "seed": 4300156,
+      "info": {
+        "{A}": "001_bottle/base8",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300158,
+      "info": {
+        "{A}": "001_bottle/base16",
+        "{B}": "001_bottle/base7"
+      }
+    },
+    {
+      "seed": 4300162,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base2"
+      }
+    },
+    {
+      "seed": 4300164,
+      "info": {
+        "{A}": "001_bottle/base7",
+        "{B}": "001_bottle/base3"
+      }
+    },
+    {
+      "seed": 4300165,
+      "info": {
+        "{A}": "001_bottle/base9",
+        "{B}": "001_bottle/base15"
+      }
+    },
+    {
+      "seed": 4300167,
+      "info": {
+        "{A}": "001_bottle/base14",
+        "{B}": "001_bottle/base1"
+      }
+    },
+    {
+      "seed": 4300169,
+      "info": {
+        "{A}": "001_bottle/base13",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300172,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base0"
+      }
+    },
+    {
+      "seed": 4300176,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base5"
+      }
+    },
+    {
+      "seed": 4300179,
+      "info": {
+        "{A}": "001_bottle/base4",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300180,
+      "info": {
+        "{A}": "001_bottle/base5",
+        "{B}": "001_bottle/base16"
+      }
+    },
+    {
+      "seed": 4300185,
+      "info": {
+        "{A}": "001_bottle/base16",
+        "{B}": "001_bottle/base8"
+      }
+    },
+    {
+      "seed": 4300188,
+      "info": {
+        "{A}": "001_bottle/base14",
+        "{B}": "001_bottle/base8"
+      }
+    },
+    {
+      "seed": 4300190,
+      "info": {
+        "{A}": "001_bottle/base16",
+        "{B}": "001_bottle/base2"
+      }
+    },
+    {
+      "seed": 4300191,
+      "info": {
+        "{A}": "001_bottle/base2",
+        "{B}": "001_bottle/base14"
+      }
+    },
+    {
+      "seed": 4300197,
+      "info": {
+        "{A}": "001_bottle/base15",
+        "{B}": "001_bottle/base15"
+      }
+    },
+    {
+      "seed": 4300198,
+      "info": {
+        "{A}": "001_bottle/base7",
+        "{B}": "001_bottle/base11"
+      }
+    },
+    {
+      "seed": 4300200,
+      "info": {
+        "{A}": "001_bottle/base14",
+        "{B}": "001_bottle/base10"
+      }
+    },
+    {
+      "seed": 4300201,
+      "info": {
+        "{A}": "001_bottle/base8",
+        "{B}": "001_bottle/base14"
+      }
+    },
+    {
+      "seed": 4300205,
+      "info": {
+        "{A}": "001_bottle/base7",
+        "{B}": "001_bottle/base16"
+      }
+    }
+  ]
+}

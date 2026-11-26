@@ -1,0 +1,31 @@
+# Default RoboTwin training data recipe. Set the data root through the training CLI.
+scene_filter: clean
+scene_order: random_clean
+clean_episodes_per_task: 50
+selected_tasks: null
+val_fraction: 0.01
+seed: 42
+num_frames: 33
+action_video_freq_ratio: 4
+image_size: [240, 320]
+depth_far_m: 1.5
+augmentation:
+  enabled: true
+  kind: clip
+  p: 0.5
+  augment_types: [corrupt_only, color_only, both]
+  color_jitter:
+    brightness: 0.2
+    contrast: 0.2
+    saturation: 0.2
+    hue: 0.03
+  gamma:
+    range: [0.9, 1.1]
+  gaussian_noise:
+    std: 0.01
+  random_resized_crop:
+    scale: [0.95, 1.0]
+    ratio: preserve
+  rotate:
+    degrees: 5.0
+    fill: mean

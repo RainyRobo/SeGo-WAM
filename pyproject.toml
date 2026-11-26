@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sego-wam"
+version = "0.1.0"
+description = "SeGo-WAM: semantic and geometric world-action modeling"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+  "torch==2.7.1", "torchvision==0.22.1", "accelerate==1.12.0",
+  "safetensors>=0.5", "huggingface-hub==0.36.0", "omegaconf>=2.3,<3",
+  "transformers==4.57.6", "einops>=0.8", "numpy>=1.26,<2",
+  "pillow>=10", "ftfy>=6", "regex", "tqdm", "sentencepiece",
+]
+
+[project.optional-dependencies]
+train = ["av>=16", "datasets==3.6.0", "pandas>=2.2", "pyarrow>=17", "deepspeed==0.18.4", "setuptools>=68"]
+server = ["websockets>=14", "msgpack>=1.0", "wam-client"]
+test = ["pytest>=8"]
+
+[tool.uv.workspace]
+members = ["packages/wam-client"]
+exclude = ["experiments/robotwin/environment"]
+
+[tool.uv.sources]
+wam-client = { workspace = true }
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
+
+[tool.setuptools.package-dir]
+"" = "src"
+dinov3 = "third_party/dinov3/dinov3"
+
+[tool.setuptools.packages.find]
+where = ["src", "third_party/dinov3"]
+include = ["wam*", "dinov3*"]
+
+[tool.setuptools.package-data]
+"wam.datasets" = ["LICENSE-augmentation"]
+"wam.models.semantic.svae" = ["LICENSE", "NOTICE"]
+"wam.models.wan22" = ["LICENSE", "NOTICE"]
+
+[tool.setuptools.data-files]
+"share/sego-wam/configs" = ["configs/*.yaml"]
+"share/sego-wam/licenses" = ["NOTICE", "licenses/*.txt", "third_party/dinov3/LICENSE.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "packages/wam-client/src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["third_party", "outputs", "assets", "weights", "data"]
+
+[tool.ruff.lint]
+select = ["E4", "E9", "F"]
+ignore = ["E402"]  # CLI adapters must add the checkout path before importing.

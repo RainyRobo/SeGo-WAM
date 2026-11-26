@@ -1,0 +1,806 @@
+{
+  "task": "place_a2b_left",
+  "phase": "clean",
+  "episodes": [
+    {
+      "seed": 4300000,
+      "info": {
+        "{A}": "107_soap/base3",
+        "{B}": "112_tea-box/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300002,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "113_coffee-box/base3",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300004,
+      "info": {
+        "{A}": "047_mouse/base2",
+        "{B}": "048_stapler/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300005,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "073_rubikscube/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300006,
+      "info": {
+        "{A}": "113_coffee-box/base1",
+        "{B}": "081_playingcards/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300007,
+      "info": {
+        "{A}": "075_bread/base6",
+        "{B}": "048_stapler/base4",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300008,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "077_phone/base4",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300009,
+      "info": {
+        "{A}": "107_soap/base3",
+        "{B}": "048_stapler/base6",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300010,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "112_tea-box/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300011,
+      "info": {
+        "{A}": "047_mouse/base2",
+        "{B}": "077_phone/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300012,
+      "info": {
+        "{A}": "050_bell/base0",
+        "{B}": "073_rubikscube/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300013,
+      "info": {
+        "{A}": "107_soap/base3",
+        "{B}": "048_stapler/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300016,
+      "info": {
+        "{A}": "075_bread/base1",
+        "{B}": "081_playingcards/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300017,
+      "info": {
+        "{A}": "077_phone/base0",
+        "{B}": "057_toycar/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300018,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "050_bell/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300019,
+      "info": {
+        "{A}": "113_coffee-box/base6",
+        "{B}": "057_toycar/base3",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300020,
+      "info": {
+        "{A}": "075_bread/base2",
+        "{B}": "050_bell/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300021,
+      "info": {
+        "{A}": "075_bread/base1",
+        "{B}": "073_rubikscube/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300022,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "050_bell/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300023,
+      "info": {
+        "{A}": "050_bell/base0",
+        "{B}": "077_phone/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300024,
+      "info": {
+        "{A}": "113_coffee-box/base1",
+        "{B}": "050_bell/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300025,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "075_bread/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300026,
+      "info": {
+        "{A}": "050_bell/base0",
+        "{B}": "073_rubikscube/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300027,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "086_woodenblock/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300028,
+      "info": {
+        "{A}": "047_mouse/base0",
+        "{B}": "057_toycar/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300029,
+      "info": {
+        "{A}": "113_coffee-box/base2",
+        "{B}": "047_mouse/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300030,
+      "info": {
+        "{A}": "075_bread/base6",
+        "{B}": "077_phone/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300031,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "107_soap/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300032,
+      "info": {
+        "{A}": "077_phone/base3",
+        "{B}": "048_stapler/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300035,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "086_woodenblock/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300036,
+      "info": {
+        "{A}": "075_bread/base3",
+        "{B}": "057_toycar/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300037,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "057_toycar/base3",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300040,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "047_mouse/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300041,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "050_bell/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300042,
+      "info": {
+        "{A}": "075_bread/base1",
+        "{B}": "077_phone/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300043,
+      "info": {
+        "{A}": "107_soap/base0",
+        "{B}": "075_bread/base5",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300044,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "075_bread/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300045,
+      "info": {
+        "{A}": "073_rubikscube/base2",
+        "{B}": "113_coffee-box/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300046,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "113_coffee-box/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300047,
+      "info": {
+        "{A}": "077_phone/base2",
+        "{B}": "047_mouse/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300048,
+      "info": {
+        "{A}": "077_phone/base1",
+        "{B}": "086_woodenblock/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300050,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "107_soap/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300051,
+      "info": {
+        "{A}": "057_toycar/base0",
+        "{B}": "113_coffee-box/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300052,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "048_stapler/base4",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300053,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "048_stapler/base5",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300055,
+      "info": {
+        "{A}": "057_toycar/base5",
+        "{B}": "081_playingcards/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300056,
+      "info": {
+        "{A}": "050_bell/base0",
+        "{B}": "047_mouse/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300057,
+      "info": {
+        "{A}": "050_bell/base0",
+        "{B}": "047_mouse/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300058,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "075_bread/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300061,
+      "info": {
+        "{A}": "073_rubikscube/base2",
+        "{B}": "048_stapler/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300062,
+      "info": {
+        "{A}": "077_phone/base2",
+        "{B}": "081_playingcards/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300064,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "057_toycar/base5",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300065,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "081_playingcards/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300066,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "112_tea-box/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300068,
+      "info": {
+        "{A}": "075_bread/base5",
+        "{B}": "073_rubikscube/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300069,
+      "info": {
+        "{A}": "057_toycar/base3",
+        "{B}": "075_bread/base3",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300070,
+      "info": {
+        "{A}": "050_bell/base0",
+        "{B}": "047_mouse/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300072,
+      "info": {
+        "{A}": "050_bell/base1",
+        "{B}": "073_rubikscube/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300073,
+      "info": {
+        "{A}": "073_rubikscube/base2",
+        "{B}": "077_phone/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300074,
+      "info": {
+        "{A}": "077_phone/base1",
+        "{B}": "057_toycar/base4",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300076,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "047_mouse/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300077,
+      "info": {
+        "{A}": "077_phone/base1",
+        "{B}": "086_woodenblock/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300078,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "113_coffee-box/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300079,
+      "info": {
+        "{A}": "050_bell/base0",
+        "{B}": "086_woodenblock/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300080,
+      "info": {
+        "{A}": "047_mouse/base1",
+        "{B}": "081_playingcards/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300081,
+      "info": {
+        "{A}": "057_toycar/base0",
+        "{B}": "073_rubikscube/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300082,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "073_rubikscube/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300083,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "113_coffee-box/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300084,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "073_rubikscube/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300085,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "057_toycar/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300087,
+      "info": {
+        "{A}": "047_mouse/base1",
+        "{B}": "057_toycar/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300088,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "050_bell/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300089,
+      "info": {
+        "{A}": "073_rubikscube/base0",
+        "{B}": "107_soap/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300090,
+      "info": {
+        "{A}": "107_soap/base0",
+        "{B}": "077_phone/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300091,
+      "info": {
+        "{A}": "077_phone/base1",
+        "{B}": "050_bell/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300092,
+      "info": {
+        "{A}": "047_mouse/base1",
+        "{B}": "113_coffee-box/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300093,
+      "info": {
+        "{A}": "077_phone/base1",
+        "{B}": "050_bell/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300095,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "112_tea-box/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300097,
+      "info": {
+        "{A}": "077_phone/base2",
+        "{B}": "073_rubikscube/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300098,
+      "info": {
+        "{A}": "075_bread/base2",
+        "{B}": "086_woodenblock/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300099,
+      "info": {
+        "{A}": "077_phone/base0",
+        "{B}": "086_woodenblock/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300103,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "048_stapler/base3",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300104,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "112_tea-box/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300105,
+      "info": {
+        "{A}": "113_coffee-box/base6",
+        "{B}": "057_toycar/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300107,
+      "info": {
+        "{A}": "075_bread/base0",
+        "{B}": "048_stapler/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300108,
+      "info": {
+        "{A}": "057_toycar/base2",
+        "{B}": "047_mouse/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300109,
+      "info": {
+        "{A}": "077_phone/base2",
+        "{B}": "107_soap/base2",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300110,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "107_soap/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300112,
+      "info": {
+        "{A}": "057_toycar/base2",
+        "{B}": "047_mouse/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300113,
+      "info": {
+        "{A}": "075_bread/base1",
+        "{B}": "073_rubikscube/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300114,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "047_mouse/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300116,
+      "info": {
+        "{A}": "047_mouse/base2",
+        "{B}": "077_phone/base4",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300117,
+      "info": {
+        "{A}": "050_bell/base0",
+        "{B}": "107_soap/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300118,
+      "info": {
+        "{A}": "050_bell/base1",
+        "{B}": "057_toycar/base1",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300119,
+      "info": {
+        "{A}": "107_soap/base0",
+        "{B}": "086_woodenblock/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300120,
+      "info": {
+        "{A}": "077_phone/base0",
+        "{B}": "073_rubikscube/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300121,
+      "info": {
+        "{A}": "047_mouse/base2",
+        "{B}": "075_bread/base1",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300122,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "047_mouse/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300123,
+      "info": {
+        "{A}": "113_coffee-box/base1",
+        "{B}": "057_toycar/base2",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300124,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "048_stapler/base2",
+        "{a}": "left"
+      }
+    }
+  ]
+}

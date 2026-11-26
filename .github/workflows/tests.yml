@@ -1,0 +1,33 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CUDA_VISIBLE_DEVICES: ""
+      OMP_NUM_THREADS: "2"
+      HF_HUB_OFFLINE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.5"
+          python-version: "3.10"
+          enable-cache: true
+      - name: Install
+        run: uv sync --locked --extra train --extra server --extra test
+      - name: Tests
+        run: uv run --locked --extra train --extra server --extra test python -m pytest -q
+      - name: Lint
+        run: uvx pre-commit run --all-files
+      - name: Build distributions
+        run: uv build --out-dir /tmp/sego-dist

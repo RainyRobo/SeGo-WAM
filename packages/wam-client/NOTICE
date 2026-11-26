@@ -1,0 +1,6 @@
+The files msgpack_numpy.py and websocket_client_policy.py are adapted from
+openpi-client (Apache License 2.0), with SeGo-WAM-specific control messages and
+connection handling. The Apache License text is included in LICENSE-Apache-2.0.
+Their original license attribution remains in each file.
+
+Other code in this package is distributed under the MIT License in LICENSE.

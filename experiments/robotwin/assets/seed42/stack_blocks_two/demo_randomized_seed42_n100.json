@@ -1,0 +1,906 @@
+{
+  "task": "stack_blocks_two",
+  "phase": "random",
+  "episodes": [
+    {
+      "seed": 4300000,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300001,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300002,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300003,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300006,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300007,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300008,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300010,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300011,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300012,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300013,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300014,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300015,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300016,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300017,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300018,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300019,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300020,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300022,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300023,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300024,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300026,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300027,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300028,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300029,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300030,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300031,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300032,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300034,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300035,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300036,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300037,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300038,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300039,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300040,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300041,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300042,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300043,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300045,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300046,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300047,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300048,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300049,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300050,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300051,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300052,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300054,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300055,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300056,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300057,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300059,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300060,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300061,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300062,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300063,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300064,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300065,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300066,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300067,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300068,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300069,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300070,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300071,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300073,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300074,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300075,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300076,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300077,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300078,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300079,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300080,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300081,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300082,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300083,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300084,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300085,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300086,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300087,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300088,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300090,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300091,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300093,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300094,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300095,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300096,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300097,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300098,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300099,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300100,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300101,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300102,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300103,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300104,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300105,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300106,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300107,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300108,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300109,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300110,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300111,
+      "info": {
+        "{A}": "red block",
+        "{B}": "green block",
+        "{a}": "left",
+        "{b}": "left"
+      }
+    }
+  ]
+}

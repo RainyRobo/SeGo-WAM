@@ -1,0 +1,606 @@
+{
+  "task": "stack_bowls_three",
+  "phase": "random",
+  "episodes": [
+    {
+      "seed": 4300002,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300005,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300006,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300007,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300010,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300011,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300014,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300016,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300019,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300020,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300024,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300026,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300027,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300028,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300030,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300031,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300033,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300034,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300035,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300036,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300041,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300042,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300045,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300046,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300048,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300049,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300050,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300059,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300062,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300064,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300066,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300067,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300068,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300070,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300071,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300073,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300076,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300078,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300079,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300080,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300083,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300085,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300086,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300087,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300090,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300091,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300092,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300095,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300096,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300098,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300103,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300105,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300107,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300108,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300109,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300112,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300113,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300115,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300116,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300119,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300123,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300124,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300125,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300126,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300128,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300130,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300135,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300136,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300138,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300139,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300140,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300142,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300144,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300148,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300149,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300152,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300155,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300156,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300158,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300159,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300161,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300162,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300165,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300171,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300174,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300176,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300177,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300179,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300180,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300183,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300185,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300186,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300187,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300188,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300189,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300192,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300195,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300196,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300197,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    },
+    {
+      "seed": 4300201,
+      "info": {
+        "{A}": "002_bowl/base3"
+      }
+    }
+  ]
+}

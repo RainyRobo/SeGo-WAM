@@ -1,0 +1,20 @@
+SeGo-WAM is released under the MIT License. The components below come from or
+build on other projects and keep their own licenses.
+
+Model and training code    Fast-WAM (MIT, licenses/FastWAM-MIT.txt)
+                           https://github.com/yuantianyuan01/FastWAM
+Video backbone, RGB VAE,   Wan2.2, DiffSynth-Studio
+text encoder               (Apache-2.0, src/wam/models/wan22/LICENSE)
+Depth VAE                  PrismWAM, following the Wan architecture
+                           https://github.com/THUSI-Lab/PrismWAM
+                           Weights are downloaded from THUSI-Lab/PrismWAM
+                           and are not redistributed here.
+Semantic encoder           DINOv3 (DINOv3 License, third_party/dinov3/LICENSE.md)
+Semantic VAE               OpenWAM (Apache-2.0, src/wam/models/semantic/svae/LICENSE)
+Clip augmentation          PatchWAM, adapted from ImageWAM
+                           Copyright (c) 2026 Yuyang "Alice.L"
+                           (MIT, src/wam/datasets/LICENSE-augmentation)
+Policy client              openpi-client (Apache-2.0, packages/wam-client/LICENSE-Apache-2.0)
+RoboTwin evaluation        RoboTwin (MIT, experiments/robotwin/LICENSE-RoboTwin)
+
+RoboTwin assets and cuRobo keep their upstream licenses.

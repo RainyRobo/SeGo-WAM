@@ -1,0 +1,5 @@
+Wan transformer, VAE and text encoder components derive from Wan2.2 and
+DiffSynth-Studio under Apache License 2.0; see LICENSE in this directory.
+Original repositories: Wan-Video/Wan2.2 and modelscope/DiffSynth-Studio.
+SeGo-WAM modifications include the joint world/action attention layout,
+independent stream projections, visual experts and current observation conditions.

@@ -1,0 +1,34 @@
+[project]
+name = "sego-wam-robotwin-evaluation"
+version = "0.1.0"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+  "torch==2.7.1", "torchvision==0.22.1", "numpy==1.26.4",
+  "sapien==3.0.0b1", "mplib==0.2.1", "gymnasium==0.29.1",
+  "scipy==1.10.1", "trimesh==4.4.3", "open3d==0.18.0",
+  "transforms3d==0.4.2", "toppra==0.6.3", "warp-lang==1.2.1",
+  "imageio==2.34.2", "opencv-python-headless==4.10.0.84",
+  "pillow>=10", "pyyaml>=6", "h5py>=3.10", "pyglet<2", "av>=16",
+  "matplotlib>=3.7", "pybind11>=2.13", "networkx>=3",
+  "numpy-quaternion", "yourdfpy>=0.0.53", "importlib-resources",
+  "scikit-image", "tqdm", "setuptools>=77,<81", "setuptools-scm>=6.2",
+  "wheel", "ninja", "wam-client",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+wam-client = { path = "../../../packages/wam-client", editable = true }
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true

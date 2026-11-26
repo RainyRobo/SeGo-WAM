@@ -1,0 +1,906 @@
+{
+  "task": "scan_object",
+  "phase": "clean",
+  "episodes": [
+    {
+      "seed": 4300007,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300008,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300017,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300019,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300021,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300024,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300034,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base3",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300036,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300040,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300043,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300048,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300054,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300058,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300062,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300071,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300075,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base3",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300082,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300085,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300093,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300094,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300095,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300103,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300105,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300106,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300107,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300114,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300116,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300118,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300126,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300130,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300134,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300138,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base3",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300146,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300148,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300150,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300154,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300155,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300165,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300169,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300171,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300177,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300180,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300183,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300195,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base3",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300197,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base3",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300199,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300206,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300208,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300210,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300216,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300218,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300224,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300234,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300236,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300241,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300249,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300256,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300259,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300261,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300262,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300272,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300273,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300278,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300285,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300289,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300294,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300296,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300297,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300299,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300316,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300322,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300323,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300324,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300330,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300331,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300335,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300337,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base3",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300338,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300340,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300341,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300347,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300348,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300350,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300352,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300353,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300355,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300356,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300357,
+      "info": {
+        "{A}": "112_tea-box/base0",
+        "{B}": "024_scanner/base3",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300367,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300377,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300379,
+      "info": {
+        "{A}": "112_tea-box/base4",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300380,
+      "info": {
+        "{A}": "112_tea-box/base5",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300382,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300387,
+      "info": {
+        "{A}": "112_tea-box/base1",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300390,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base2",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300392,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base4",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300393,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base2",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300397,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300404,
+      "info": {
+        "{A}": "112_tea-box/base3",
+        "{B}": "024_scanner/base3",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300407,
+      "info": {
+        "{A}": "112_tea-box/base2",
+        "{B}": "024_scanner/base4",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    }
+  ]
+}

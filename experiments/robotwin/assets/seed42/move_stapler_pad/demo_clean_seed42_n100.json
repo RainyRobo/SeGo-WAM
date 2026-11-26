@@ -1,0 +1,806 @@
+{
+  "task": "move_stapler_pad",
+  "phase": "clean",
+  "episodes": [
+    {
+      "seed": 4300000,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Cyan",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300001,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Gray",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300002,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Cyan",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300003,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Black",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300004,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Black",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300005,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Gray",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300006,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Blue",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300007,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Blue",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300008,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300009,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Cyan",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300010,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Blue",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300011,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Black",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300012,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Yellow",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300013,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300014,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Green",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300015,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Black",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300016,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "Green",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300017,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300018,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Blue",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300019,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300020,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Yellow",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300021,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Blue",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300022,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Gray",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300023,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Cyan",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300024,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Yellow",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300026,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Cyan",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300027,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Blue",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300028,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Cyan",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300029,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Yellow",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300030,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Green",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300031,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Blue",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300032,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300033,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300034,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300035,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Green",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300036,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Cyan",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300037,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Cyan",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300038,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "Blue",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300039,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Black",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300040,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300041,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Red",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300042,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Yellow",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300043,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Black",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300045,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Blue",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300046,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300047,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300048,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300049,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Red",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300050,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Blue",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300051,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Cyan",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300052,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "Cyan",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300053,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Red",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300054,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Red",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300055,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300056,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "Black",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300057,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Gray",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300058,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Magenta",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300059,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Green",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300060,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Magenta",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300061,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Cyan",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300062,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Yellow",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300063,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300064,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300065,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Red",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300066,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Black",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300067,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Yellow",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300068,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300069,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Magenta",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300070,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Blue",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300071,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Black",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300072,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Gray",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300073,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Blue",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300074,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Cyan",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300075,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "Black",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300076,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Red",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300077,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300078,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Black",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300079,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300080,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Red",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300081,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300082,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Cyan",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300083,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "Green",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300084,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300085,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Magenta",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300086,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300087,
+      "info": {
+        "{A}": "048_stapler/base1",
+        "{B}": "Gray",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300088,
+      "info": {
+        "{A}": "048_stapler/base5",
+        "{B}": "Black",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300089,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Magenta",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300090,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300091,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Green",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300092,
+      "info": {
+        "{A}": "048_stapler/base4",
+        "{B}": "Black",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300093,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Magenta",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300094,
+      "info": {
+        "{A}": "048_stapler/base0",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300095,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Red",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300096,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Gray",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300097,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Magenta",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300098,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Red",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300099,
+      "info": {
+        "{A}": "048_stapler/base3",
+        "{B}": "Magenta",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300100,
+      "info": {
+        "{A}": "048_stapler/base2",
+        "{B}": "Red",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300102,
+      "info": {
+        "{A}": "048_stapler/base6",
+        "{B}": "Gray",
+        "{a}": "left"
+      }
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+{
+  "task": "beat_block_hammer",
+  "phase": "random",
+  "episodes": [
+    {
+      "seed": 4300000,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300001,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300003,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300004,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300006,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300008,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300009,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300010,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300014,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300015,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300016,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300020,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300021,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300023,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300024,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300025,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300027,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300028,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300030,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300031,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300033,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300036,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300037,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300038,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300039,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300040,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300041,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300042,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300043,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300045,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300046,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300047,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300048,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300049,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300050,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300052,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300055,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300056,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300058,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300061,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300064,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300065,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300066,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300067,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300068,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300070,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300073,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300075,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300076,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300078,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300079,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300081,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300082,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300083,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300084,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300087,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300088,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300091,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300092,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300093,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300094,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300095,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300096,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300097,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300098,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300099,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300100,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300101,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300102,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300103,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300104,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300105,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300106,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300107,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300111,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300112,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300114,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300115,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300116,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300117,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300118,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300119,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300123,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300124,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300125,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300126,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300127,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300128,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300129,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300130,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300131,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300132,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300134,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300135,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300136,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300137,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300140,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "left"
+      }
+    },
+    {
+      "seed": 4300141,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300143,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    },
+    {
+      "seed": 4300147,
+      "info": {
+        "{A}": "020_hammer/base0",
+        "{a}": "right"
+      }
+    }
+  ]
+}

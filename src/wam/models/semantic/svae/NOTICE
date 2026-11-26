@@ -1,0 +1,3 @@
+S-VAE network adapted from OpenWAM-Official/OpenWAM,
+commit 782e3133f674449e2986754cfc5f7c4e204835a2, under Apache License 2.0.
+Modified by SeGo-WAM: frozen DINO integration and independent semantic projection.

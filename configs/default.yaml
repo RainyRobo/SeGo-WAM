@@ -1,0 +1,18 @@
+# Paths may be overridden without changing the public model or recipe.
+model_file: model.yaml
+data_file: data.yaml
+training_file: training.yaml
+assets:
+  root: ${oc.env:SEGO_ASSET_ROOT,assets}
+  wan: ${assets.root}
+  dino: ${assets.root}/dinov3.pth
+  semantic_vae: ${assets.root}/semantic_vae.safetensors
+inference:
+  num_inference_steps: 10
+  sigma_shift: null
+  seed: 42
+  action_horizon: 32
+  num_video_frames: 9
+  step_cache:
+    cosine_threshold: 0.99
+    max_skips: 3

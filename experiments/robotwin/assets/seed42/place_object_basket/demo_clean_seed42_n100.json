@@ -1,0 +1,906 @@
+{
+  "task": "place_object_basket",
+  "phase": "clean",
+  "episodes": [
+    {
+      "seed": 4300000,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300001,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300003,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300005,
+      "info": {
+        "{A}": "057_toycar/base3",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300006,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300007,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300008,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300009,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300014,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300016,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300017,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300020,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300023,
+      "info": {
+        "{A}": "057_toycar/base3",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300024,
+      "info": {
+        "{A}": "057_toycar/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300025,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300026,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300027,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300032,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300033,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300034,
+      "info": {
+        "{A}": "057_toycar/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300036,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300039,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300040,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300041,
+      "info": {
+        "{A}": "057_toycar/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300043,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300044,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300045,
+      "info": {
+        "{A}": "057_toycar/base5",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300046,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300048,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300049,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300053,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300057,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300061,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300063,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300065,
+      "info": {
+        "{A}": "057_toycar/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300066,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300067,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300072,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300074,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300078,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300079,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300082,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300086,
+      "info": {
+        "{A}": "057_toycar/base5",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300090,
+      "info": {
+        "{A}": "057_toycar/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300091,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300092,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300093,
+      "info": {
+        "{A}": "057_toycar/base5",
+        "{B}": "110_basket/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300094,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300098,
+      "info": {
+        "{A}": "057_toycar/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300100,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300103,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300107,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300109,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300112,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300114,
+      "info": {
+        "{A}": "057_toycar/base3",
+        "{B}": "110_basket/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300115,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300116,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300117,
+      "info": {
+        "{A}": "057_toycar/base0",
+        "{B}": "110_basket/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300118,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "110_basket/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300120,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300121,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300123,
+      "info": {
+        "{A}": "057_toycar/base0",
+        "{B}": "110_basket/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300124,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300125,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300127,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300128,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300129,
+      "info": {
+        "{A}": "057_toycar/base5",
+        "{B}": "110_basket/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300130,
+      "info": {
+        "{A}": "057_toycar/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300135,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300136,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300137,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300138,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300141,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300143,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300144,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300146,
+      "info": {
+        "{A}": "057_toycar/base5",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300147,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300148,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300149,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300150,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300152,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300153,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300154,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300155,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300156,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300158,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300159,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300160,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300161,
+      "info": {
+        "{A}": "081_playingcards/base1",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300162,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300163,
+      "info": {
+        "{A}": "057_toycar/base4",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300164,
+      "info": {
+        "{A}": "057_toycar/base3",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300165,
+      "info": {
+        "{A}": "057_toycar/base5",
+        "{B}": "110_basket/base1",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300167,
+      "info": {
+        "{A}": "057_toycar/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300168,
+      "info": {
+        "{A}": "057_toycar/base1",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300169,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "right",
+        "{b}": "left"
+      }
+    },
+    {
+      "seed": 4300171,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300172,
+      "info": {
+        "{A}": "081_playingcards/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300173,
+      "info": {
+        "{A}": "057_toycar/base2",
+        "{B}": "110_basket/base1",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    },
+    {
+      "seed": 4300174,
+      "info": {
+        "{A}": "081_playingcards/base0",
+        "{B}": "110_basket/base0",
+        "{a}": "left",
+        "{b}": "right"
+      }
+    }
+  ]
+}

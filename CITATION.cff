@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use SeGo-WAM in your research, please cite this work using the metadata below."
+type: software
+title: "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice"
+authors:
+  - family-names: Liu
+    given-names: Yu
+    affiliation: Jilin University; Tencent Robotics X
+  - family-names: Zhang
+    given-names: Jialiang
+    affiliation: Jilin University
+  - family-names: Lin
+    given-names: Haitao
+    affiliation: Tencent Robotics X
+  - family-names: Cai
+    given-names: Ziyi
+    affiliation: Tsinghua University
+  - family-names: Bao
+    given-names: Yanqi
+    affiliation: Horizon Robotics
+  - family-names: Huang
+    given-names: Zhitong
+    affiliation: Tencent ARC Lab
+  - family-names: Zhang
+    given-names: He
+    affiliation: Tencent Robotics X
+  - family-names: Wang
+    given-names: Shuo
+    affiliation: Tsinghua University
+  - family-names: Fan
+    given-names: Zipei
+    affiliation: Jilin University
+  - family-names: Zhang
+    given-names: Jingbo
+    affiliation: Tencent Robotics X
+repository-code: "https://github.com/RainyRobo/SeGo-WAM"
+url: "https://github.com/RainyRobo/SeGo-WAM"
+license: MIT

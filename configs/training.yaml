@@ -1,0 +1,27 @@
+# Default continuous joint training recipe. Resource overrides only change execution.
+seed: 42
+epochs: 15
+max_steps: null
+global_batch: 256
+batch_size: 2
+num_workers: 8
+mixed_precision: bf16
+learning_rate: 0.0001
+weight_decay: 0.01
+betas:
+- 0.9
+- 0.95
+warmup_ratio: 0.05
+min_lr_ratio: 0.01
+max_grad_norm: 1.0
+gradient_checkpointing: true
+keep_states: 2
+conditioning_latent_noise:
+  enabled: true
+  probability: 0.1
+  alpha_max: 0.2
+  semantic: true
+  depth: true
+validation_every: 500
+validation_batches: 1
+initialization: pretrained

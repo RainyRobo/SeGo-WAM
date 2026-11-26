@@ -1,0 +1,25 @@
+.venv/
+.venv
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+assets/
+weights/
+outputs/
+data/
+env.local.sh
+.env
+*.safetensors
+*.pt
+*.pth
+*.mkv
+*.mp4
+build/
+dist/
+!docs/assets/
+!docs/assets/*.svg
+# Fixed RoboTwin seed/info files are benchmark inputs.
+!experiments/robotwin/assets/
+!experiments/robotwin/assets/seed42/
+!experiments/robotwin/assets/seed42/**

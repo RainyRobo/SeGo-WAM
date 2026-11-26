@@ -1,0 +1,606 @@
+{
+  "task": "lift_pot",
+  "phase": "random",
+  "episodes": [
+    {
+      "seed": 4300008,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300009,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300014,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300016,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300017,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300024,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300027,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300028,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300030,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300031,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300033,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300038,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300041,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300044,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300046,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300050,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300051,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300052,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300053,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300054,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300057,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300062,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300068,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300074,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300078,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300080,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300081,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300084,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300090,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300092,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300093,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300094,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300096,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300099,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300100,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300103,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300106,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300108,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300112,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300115,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300119,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300120,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300121,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300122,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300127,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300128,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300135,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300136,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300139,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300142,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300146,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300149,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300155,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300157,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300158,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300160,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300163,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300171,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300174,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300175,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300177,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300178,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300182,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300191,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300194,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300195,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300196,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300197,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300208,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300210,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300216,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300220,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300235,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300239,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300242,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300243,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300244,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300247,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300249,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300251,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300265,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300266,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300271,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300273,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300275,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300281,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300286,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300288,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300289,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300290,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300291,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300293,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300296,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300298,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300300,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300303,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300307,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300309,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300310,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    },
+    {
+      "seed": 4300314,
+      "info": {
+        "{A}": "060_kitchenpot/base0"
+      }
+    }
+  ]
+}
