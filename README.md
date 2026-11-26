@@ -40,6 +40,15 @@ uv sync --locked --extra server                 # inference
 uv sync --locked --extra train --extra server   # training
 ```
 
+Alternatively, build the GPU container for inference and training:
+
+```bash
+docker build -t segowam:local .
+```
+
+See [Docker quick start](docs/docker.md) for GPU selection, persistent weights/cache,
+and training commands. RoboTwin simulation runs separately.
+
 ## Inference
 
 ```bash
@@ -96,10 +105,6 @@ This runs 50 tasks × {clean, randomized} × 100 fixed episodes. See [docs/evalu
   year    = {2026}
 }
 ```
-
-## Acknowledgments
-
-This code builds on [Wan2.2](https://github.com/Wan-Video/Wan2.2), [DINOv3](https://github.com/facebookresearch/dinov3), [DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio), [OpenWAM](https://github.com/OpenWAM-Official/OpenWAM), [Fast-WAM](https://github.com/yuantianyuan01/FastWAM), [PrismWAM](https://github.com/THUSI-Lab/PrismWAM), [PatchWAM](https://github.com/TianhengW/PatchWAM), [ImageWAM](https://github.com/yuyangalin/ImageWAM) and [RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin).
 
 ## License
 

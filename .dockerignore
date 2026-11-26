@@ -1,0 +1,19 @@
+# Build from release sources only, including untracked-file protection.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!LICENSE
+!NOTICE
+!licenses/**
+!configs/**
+!src/**
+!scripts/**
+!packages/wam-client/**
+!third_party/dinov3/**
+**/__pycache__
+**/*.pyc
+**/.venv
+**/*.egg-info
+**/.env
+**/*.log
