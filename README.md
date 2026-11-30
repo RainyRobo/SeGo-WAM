@@ -7,6 +7,7 @@ Yu Liu<sup>1,2</sup>, Jialiang Zhang<sup>1</sup>, Haitao Lin<sup>2</sup>, Ziyi C
 <sup>1</sup> Jilin University &nbsp; <sup>2</sup> Tencent Robotics X &nbsp; <sup>3</sup> Tsinghua University &nbsp; <sup>4</sup> Horizon Robotics &nbsp; <sup>5</sup> Tencent ARC Lab
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2611.35609"><img src="https://img.shields.io/badge/arXiv-2611.35609-b31b1b?style=flat&amp;logo=arxiv" alt="arXiv"></a>
   <a href="https://rainyrobo.github.io/SeGo-WAM/"><img src="https://img.shields.io/badge/Project%20Page-SeGo--WAM-blue?style=flat&amp;logo=github" alt="Project Page"></a>
   <a href="https://huggingface.co/RainyBot/SeGo-WAM"><img src="https://img.shields.io/badge/Hugging%20Face-Models-orange?style=flat&amp;logo=huggingface" alt="Hugging Face Models"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat" alt="License: MIT"></a>
@@ -102,6 +103,7 @@ This runs 50 tasks × {clean, randomized} × 100 fixed episodes. See [docs/evalu
   title   = {SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice},
   author  = {Liu, Yu and Zhang, Jialiang and Lin, Haitao and Cai, Ziyi and Bao, Yanqi and
              Huang, Zhitong and Zhang, He and Wang, Shuo and Fan, Zipei and Zhang, Jingbo},
+  journal = {arXiv preprint arXiv:2611.35609},
   year    = {2026}
 }
 ```

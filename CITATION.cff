@@ -36,3 +36,34 @@ authors:
 repository-code: "https://github.com/RainyRobo/SeGo-WAM"
 url: "https://github.com/RainyRobo/SeGo-WAM"
 license: MIT
+identifiers:
+  - type: url
+    value: "https://arxiv.org/abs/2611.35609"
+    description: arXiv preprint
+preferred-citation:
+  type: article
+  title: "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice"
+  authors:
+    - family-names: Liu
+      given-names: Yu
+    - family-names: Zhang
+      given-names: Jialiang
+    - family-names: Lin
+      given-names: Haitao
+    - family-names: Cai
+      given-names: Ziyi
+    - family-names: Bao
+      given-names: Yanqi
+    - family-names: Huang
+      given-names: Zhitong
+    - family-names: Zhang
+      given-names: He
+    - family-names: Wang
+      given-names: Shuo
+    - family-names: Fan
+      given-names: Zipei
+    - family-names: Zhang
+      given-names: Jingbo
+  journal: "arXiv preprint arXiv:2611.35609"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.35609"

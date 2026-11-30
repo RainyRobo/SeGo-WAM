@@ -37,6 +37,7 @@ See the [evaluation guide](https://github.com/RainyRobo/SeGo-WAM/blob/main/docs/
   title   = {SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice},
   author  = {Liu, Yu and Zhang, Jialiang and Lin, Haitao and Cai, Ziyi and Bao, Yanqi and
              Huang, Zhitong and Zhang, He and Wang, Shuo and Fan, Zipei and Zhang, Jingbo},
+  journal = {arXiv preprint arXiv:2611.35609},
   year    = {2026}
 }
 ```
