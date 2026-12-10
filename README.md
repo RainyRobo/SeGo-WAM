@@ -19,6 +19,12 @@ Yu Liu<sup>1,2</sup>, Jialiang Zhang<sup>1</sup>, Haitao Lin<sup>2</sup>, Ziyi C
   <img src="docs/assets/teaser.png" alt="SeGo-WAM: semantic and geometric futures for robot actions, with RGB prediction used only during training" width="100%">
 </p>
 
+## News
+
+- **[December 2026]** 🤗 Happy to bring SeGo-WAM to the [LeRobot](https://huggingface.co/docs/lerobot/main/third_party_policies) community! Our [policy plugin](https://github.com/RainyRobo/lerobot_policy_segowam) is now available for inference and fine-tuning.
+
+## Overview
+
 **SeGo-WAM** is a world action model that jointly predicts **semantic (DINOv3) and geometric (depth) futures alongside robot actions**. A shared Video Transformer models the world streams, while an independent Action Transformer attends only to depth and semantic tokens. RGB prediction provides auxiliary supervision during training and is skipped at inference.
 
 ## Models
