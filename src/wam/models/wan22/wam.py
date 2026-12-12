@@ -12,6 +12,7 @@ from wam.models.world_model.attention import (
     build_joint_attention_masks,
 )
 from wam.models.common import temporal_pool_to_latent, StreamProjection
+from wam.view_layout import get_view_layout
 from wam.models.geometry.depth_stream_projection import DepthStreamProjection
 from wam.models.semantic.svae.artifacts import build_compressor
 from wam.models.semantic import build_semantic_encoder
@@ -73,14 +74,18 @@ class WAM(nn.Module):
         loss_lambda_semantic=1.0,
         loss_lambda_action=1.0,
         semantic_compressor_ready=True,
+        view_layout="robotwin_t",
     ):
         super().__init__()
         self.world_streams = WorldModelSpec().streams
+        self.view_layout = get_view_layout(view_layout)
         self.video_expert = video_expert
         self.action_expert = action_expert
         object.__setattr__(self, "mot", mot)
         object.__setattr__(self, "semantic_encoder", semantic_encoder)
         object.__setattr__(self, "depth_vae", depth_vae)
+        if semantic_encoder is not None:
+            semantic_encoder.view_layout = self.view_layout
         self.vae = vae
         self.text_encoder = text_encoder
         self.tokenizer = tokenizer
@@ -224,6 +229,7 @@ class WAM(nn.Module):
             device=device,
             torch_dtype=torch_dtype,
             semantic_compressor_ready=ready,
+            view_layout=view_layout,
             **kwargs,
         )
 
@@ -330,6 +336,7 @@ class WAM(nn.Module):
             action_seq_len,
             str(device),
             tuple(semantic_grid),
+            self.view_layout.name,
         )
         if cache is not None and key in cache:
             return cache[key]
@@ -341,6 +348,7 @@ class WAM(nn.Module):
             action_seq_len=action_seq_len,
             device=device,
             semantic_grid=semantic_grid,
+            view_layout=self.view_layout.name,
             video_to_video_mask=self.video_expert.build_video_to_video_mask,
         )
         if cache is not None:
@@ -1024,9 +1032,15 @@ class WAM(nn.Module):
         return_world: bool = False,
         cache_context: bool = False,
         step_cache: Optional[Any] = None,
+        batch_seeds: Optional[list] = None,
     ) -> dict[str, Any]:
         if not skip_rgb_stream or return_world:
             raise ValueError("Released inference skips RGB and returns actions only")
+        batch_size = int(depth_obs.shape[0])
+        if batch_size < 1 or semantic_obs.shape[0] != batch_size:
+            raise ValueError("Depth and semantic observations require matching nonempty batches")
+        if batch_seeds is not None and len(batch_seeds) != batch_size:
+            raise ValueError("batch_seeds must match the observation batch")
         if num_video_frames <= 1:
             raise ValueError("Action inference requires future world frames")
         self.eval()
@@ -1044,6 +1058,8 @@ class WAM(nn.Module):
                 context_mask=context_mask,
                 proprio=proprio.to(device=self.device, dtype=self.torch_dtype),
             )
+        if context.shape[0] != batch_size or context_mask.shape[0] != batch_size:
+            raise ValueError("Text context must match the observation batch")
         fuse_flag = bool(
             getattr(self.video_expert, "fuse_vae_embedding_in_latents", False)
         )
@@ -1059,33 +1075,22 @@ class WAM(nn.Module):
                 f"`semantic_obs` must be 5D [1,C,T',H',W'], got {tuple(semantic_obs.shape)}"
             )
         sem_first_frame = semantic_obs[:, :, 0:1].clone()
-        gen_d = (
-            None
-            if seed is None
-            else torch.Generator(device=rand_device).manual_seed(seed + 3)
-        )
-        gen_s = (
-            None
-            if seed is None
-            else torch.Generator(device=rand_device).manual_seed(seed + 1)
-        )
-        gen_a = (
-            None
-            if seed is None
-            else torch.Generator(device=rand_device).manual_seed(seed + 2)
-        )
-        latents_action = torch.randn(
-            (1, action_horizon, self.action_expert.action_dim),
-            generator=gen_a,
-            device=rand_device,
-            dtype=torch.float32,
-        ).to(device=self.device, dtype=self.torch_dtype)
-        latents_dep = torch.randn(
-            depth_obs.shape, generator=gen_d, device=rand_device, dtype=torch.float32
-        ).to(device=self.device, dtype=self.torch_dtype)
-        latents_sem = torch.randn(
-            semantic_obs.shape, generator=gen_s, device=rand_device, dtype=torch.float32
-        ).to(device=self.device, dtype=self.torch_dtype)
+        def noise(shape, offset):
+            seeds = batch_seeds if batch_seeds is not None else [seed] * batch_size
+            rows = []
+            for row_seed in seeds:
+                generator = None if row_seed is None else torch.Generator(
+                    device=rand_device
+                ).manual_seed(row_seed + offset)
+                rows.append(torch.randn(
+                    (1, *shape[1:]), generator=generator,
+                    device=rand_device, dtype=torch.float32,
+                ))
+            return torch.cat(rows).to(device=self.device, dtype=self.torch_dtype)
+
+        latents_action = noise((batch_size, action_horizon, self.action_expert.action_dim), 2)
+        latents_dep = noise(depth_obs.shape, 3)
+        latents_sem = noise(semantic_obs.shape, 1)
         ts_v, dt_v = self.infer_video_scheduler.build_inference_schedule(
             num_inference_steps=num_inference_steps,
             device=self.device,
@@ -1101,18 +1106,18 @@ class WAM(nn.Module):
         if step_cache is not None:
             step_cache.reset()
         for step_t_v, step_dt_v, step_t_a, step_dt_a in zip(ts_v, dt_v, ts_a, dt_a):
-            timestep_video = step_t_v.unsqueeze(0).to(
+            timestep_video = step_t_v.reshape(1).expand(batch_size).to(
                 dtype=latents_dep.dtype, device=self.device
             )
-            timestep_action = step_t_a.unsqueeze(0).to(
+            timestep_action = step_t_a.reshape(1).expand(batch_size).to(
                 dtype=latents_action.dtype, device=self.device
             )
             if fuse_flag:
                 latents_dep[:, :, 0:1] = dep_first_frame
                 latents_sem[:, :, 0:1] = sem_first_frame
 
-            def compute_preds():
-                return self._predict_streams_multimodal(
+            def compute_preds(rows=None):
+                inputs = dict(
                     dep_latents=latents_dep,
                     sem_latents=latents_sem,
                     latents_action=latents_action,
@@ -1120,14 +1125,17 @@ class WAM(nn.Module):
                     timestep_action=timestep_action,
                     context=context,
                     context_mask=context_mask,
-                    fuse_flag=fuse_flag,
                 )
+                if rows is not None:
+                    inputs = {name: tensor[rows] for name, tensor in inputs.items()}
+                return self._predict_streams_multimodal(**inputs, fuse_flag=fuse_flag)
 
-            preds = (
-                step_cache.predict(compute_preds)
-                if step_cache is not None
-                else compute_preds()
-            )
+            if step_cache is None:
+                preds = compute_preds()
+            elif batch_size == 1:
+                preds = step_cache.predict(compute_preds)
+            else:
+                preds = step_cache.predict_batch(compute_preds, batch_size)
             latents_dep = self.infer_video_scheduler.step(
                 preds["pred_depth"], step_dt_v, latents_dep
             )
@@ -1140,11 +1148,8 @@ class WAM(nn.Module):
             latents_sem = self.infer_video_scheduler.step(
                 sem_velocity.to(latents_sem.dtype), step_dt_v, latents_sem
             )
-        return {
-            "action": latents_action[0]
-            .detach()
-            .to(device="cpu", dtype=torch.float32)
-        }
+        action = latents_action.detach().to(device="cpu", dtype=torch.float32)
+        return {"action": action[0] if batch_size == 1 else action}
 
 
 def _scheduler_loss_kwargs(
@@ -1218,6 +1223,7 @@ def create_from_config(config, device="cpu", dtype=torch.float32):
             device=device,
             torch_dtype=dtype,
             semantic_compressor_ready=False,
+            view_layout=config.get("view_layout", "robotwin_t"),
             **kwargs,
         )
     return model

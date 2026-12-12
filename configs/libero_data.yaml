@@ -1,0 +1,33 @@
+# Flex-π LIBERO RGB-D: four LeRobot v2 suites with native FFV1 uint16 depth.
+suites:
+- libero_spatial_no_noops_lerobot
+- libero_object_no_noops_lerobot
+- libero_goal_no_noops_lerobot
+- libero_10_no_noops_lerobot
+selected_suites: null
+val_fraction: 0.02
+seed: 42
+num_frames: 33
+action_video_freq_ratio: 4
+image_size: [224, 224]
+depth_far_m: 1.5
+augmentation:
+  enabled: true
+  kind: clip
+  p: 0.5
+  augment_types: [corrupt_only, color_only, both]
+  color_jitter:
+    brightness: 0.2
+    contrast: 0.2
+    saturation: 0.2
+    hue: 0.0
+  gamma:
+    range: [0.9, 1.1]
+  gaussian_noise:
+    std: 0.01
+  random_resized_crop:
+    scale: [0.85, 1.0]
+    ratio: preserve
+  rotate:
+    degrees: 5.0
+    fill: mean

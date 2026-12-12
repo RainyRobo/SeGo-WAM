@@ -19,6 +19,12 @@ build/
 dist/
 !docs/assets/
 !docs/assets/*.svg
+# Local benchmark checkouts, simulator environments and runtime assets.
+experiments/libero/.checkouts/
+experiments/libero/.venvs/
+experiments/libero/.assets/
+experiments/libero/.runtime/
+
 # Fixed RoboTwin seed/info files are benchmark inputs.
 !experiments/robotwin/assets/
 !experiments/robotwin/assets/seed42/

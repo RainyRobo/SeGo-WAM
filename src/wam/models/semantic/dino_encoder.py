@@ -1,7 +1,7 @@
 """Frozen DINOv3 semantic encoder.
 
 Extracts per-view dense patch features from robot camera views and tiles them
-into a T-layout grid aligned with the RGB VAE latent spatial resolution.
+into the active camera layout, aligned with the RGB VAE latent spatial grid.
 
 The encoder is frozen (``requires_grad_(False)``) during training and inference.
 """
@@ -25,6 +25,7 @@ DINO_VIEW_LAYOUT = {
     "right": {"size": (128, 160), "grid": (8, 10)},
 }
 TILED_GRID = (24, 20)
+LIBERO_TILED_GRID = (14, 28)
 
 
 def _ensure_dinov3_on_path() -> None:
@@ -52,6 +53,7 @@ class DinoEncoder(nn.Module):
         self.patch_size = 16
         self._device = torch.device(device)
         self._dtype = dtype
+        self.view_layout = None
         _ensure_dinov3_on_path()
         from dinov3.hub.backbones import dinov3_vitb16
 
@@ -95,19 +97,23 @@ class DinoEncoder(nn.Module):
     def encode_views_and_tile(self, views: Dict[str, torch.Tensor]) -> torch.Tensor:
         """Extract per-view features and tile into the active view layout.
 
-        ``robotwin_t`` (and an unset layout) keeps the original T-layout body.
+        ``libero_horizontal`` concatenates the two cameras side by side; the
+        default ``robotwin_t`` keeps the original T-layout body. The layout is
+        set by the model, with inference from the view keys as a fallback.
         """
-        if "high" not in views:
+        layout = getattr(self.view_layout, "name", None)
+        if layout is None:
+            layout = "libero_horizontal" if "image" in views else "robotwin_t"
+        if layout == "libero_horizontal":
+            keys, grid = ("image", "wrist_image"), LIBERO_TILED_GRID
+        else:
+            keys, grid = ("high", "left", "right"), TILED_GRID
+        first = views[keys[0]]
+        if first.ndim != 5:
             raise ValueError(
-                f"`views` missing required camera `high`; got {sorted(views.keys())}"
+                f"`views['{keys[0]}']` must be 5D [B,T,3,H,W], got {tuple(first.shape)}"
             )
-        keys = ("high", "left", "right")
-        high = views["high"]
-        if high.ndim != 5:
-            raise ValueError(
-                f"`views['high']` must be 5D [B,T,3,H,W], got {tuple(high.shape)}"
-            )
-        b, t = (high.shape[0], high.shape[1])
+        b, t = (first.shape[0], first.shape[1])
         feats = {}
         for key in keys:
             v = views[key]
@@ -119,11 +125,14 @@ class DinoEncoder(nn.Module):
             flat = v.reshape(n, *v.shape[2:])
             fmap = self._extract_view(flat)
             feats[key] = fmap.reshape(b, t, fmap.shape[1], fmap.shape[2], fmap.shape[3])
-        bottom = torch.cat([feats["left"], feats["right"]], dim=-1)
-        tiled = torch.cat([feats["high"], bottom], dim=-2)
-        if tiled.shape[-2:] != TILED_GRID:
+        if layout == "libero_horizontal":
+            tiled = torch.cat([feats[key] for key in keys], dim=-1)
+        else:
+            bottom = torch.cat([feats["left"], feats["right"]], dim=-1)
+            tiled = torch.cat([feats["high"], bottom], dim=-2)
+        if tiled.shape[-2:] != grid:
             raise ValueError(
-                f"Tiled semantic grid mismatch: expected {TILED_GRID}, got {tuple(tiled.shape[-2:])}. Check per-view input sizes in DINO_VIEW_LAYOUT / DINO_SPLIT_VIEW_LAYOUT."
+                f"Tiled semantic grid mismatch: expected {grid}, got {tuple(tiled.shape[-2:])}."
             )
         return tiled.permute(0, 2, 1, 3, 4).contiguous()
 

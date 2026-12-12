@@ -1,7 +1,7 @@
 SeGo-WAM is released under the MIT License. The components below come from or
 build on other projects and keep their own licenses.
 
-Model and training code    Fast-WAM (MIT, licenses/FastWAM-MIT.txt)
+Model and training code    Fast-WAM (MIT, third_party/FastWAM-MIT.txt)
                            https://github.com/yuantianyuan01/FastWAM
 Video backbone, RGB VAE,   Wan2.2, DiffSynth-Studio
 text encoder               (Apache-2.0, src/wam/models/wan22/LICENSE)

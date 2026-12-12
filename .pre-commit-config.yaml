@@ -3,4 +3,4 @@ repos:
     rev: v0.11.13
     hooks:
       - id: ruff
-        files: ^(scripts/|experiments/robotwin/eval/|src/wam/(config|runtime|checkpoint)\.py|src/wam/(policies|serving|training)/|packages/|tests/)
+        files: ^(scripts/|experiments/(robotwin|libero)/eval/|src/wam/(config|runtime|checkpoint|datasets/libero|utils/files)\.py|src/wam/(policies|serving|training)/|packages/|tests/)

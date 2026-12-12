@@ -13,7 +13,11 @@ sys.path.insert(0, str(ROOT / "src"))
 REPO = "RainyBot/SeGo-WAM"
 WAN_REPO = "Wan-AI/Wan2.2-TI2V-5B"
 TOKENIZER_FILES = ("special_tokens_map.json", "spiece.model", "tokenizer.json", "tokenizer_config.json")
-MODEL_PACKAGES = {"robotwin-clean2random": "RoboTwin", "robotwin-full": "RoboTwin-Full"}
+MODEL_PACKAGES = {
+    "robotwin-clean2random": "RoboTwin",
+    "robotwin-full": "RoboTwin-Full",
+    "libero": "LIBERO",
+}
 
 
 def validate_bundle(bundle):
@@ -21,10 +25,12 @@ def validate_bundle(bundle):
     required = ("model.safetensors", "statistics.json", *(f"tokenizer/{name}" for name in TOKENIZER_FILES))
     missing = [name for name in required if not (bundle / name).is_file() or (bundle / name).stat().st_size == 0]
     if missing:
-        model = next((name for name, package in MODEL_PACKAGES.items() if package == bundle.name),
-                     "robotwin-clean2random")
-        raise FileNotFoundError(f"Incomplete bundle at {bundle}: {', '.join(missing)}. "
-                                f"Run scripts/download_assets.py inference --model {model} --output weights.")
+        model = next((name for name, package in MODEL_PACKAGES.items() if package == bundle.name), None)
+        hint = (f" Run scripts/download_assets.py inference --model {model} --output weights."
+                if model else " Provide a complete local --bundle.")
+        raise FileNotFoundError(
+            f"Incomplete bundle at {bundle}: {', '.join(missing)}.{hint}"
+        )
     return bundle
 
 
@@ -41,7 +47,7 @@ def download_bundle(output="weights", revision="main", model="robotwin-clean2ran
 
 
 def prepare_training_assets(bundle, output="assets"):
-    """Prepare frozen training components from the RoboTwin model bundle."""
+    """Prepare frozen training components from a released model bundle."""
     from safetensors import safe_open
     import torch
     from wam.checkpoint import save_tensors

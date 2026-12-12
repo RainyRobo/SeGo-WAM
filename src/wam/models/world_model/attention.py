@@ -51,14 +51,25 @@ def build_joint_attention_masks(
     mask[action, depth.start : depth.end] = True
     frames, height, width = map(int, semantic_grid)
     if (
-        height % 3
+        min(frames, height, width) <= 0
         or height * width != semantic.tokens_per_frame
         or frames * height * width != semantic.seq_len
     ):
-        raise ValueError("Semantic token grid must align with RoboTwin T layout")
-    readable = (torch.arange(height, device=device) < height * 2 // 3)[:, None].expand(
-        height, width
-    )
+        raise ValueError("Semantic token grid must align with its camera layout")
+    if view_layout == "libero_horizontal":
+        if width % 2:
+            raise ValueError("LIBERO semantic token width must be even")
+        readable = (torch.arange(width, device=device) < width // 2)[None, :].expand(
+            height, width
+        )
+    elif view_layout == "robotwin_t":
+        if height % 3:
+            raise ValueError("RoboTwin semantic token height must be divisible by three")
+        readable = (torch.arange(height, device=device) < height * 2 // 3)[:, None].expand(
+            height, width
+        )
+    else:
+        raise ValueError(f"Unsupported semantic camera layout: {view_layout}")
     mask[action, semantic.start : semantic.end] = readable.reshape(-1).repeat(frames)
     mask[depth.start : depth.end, semantic.start : semantic.end] = True
     mask[semantic.start : semantic.end, depth.start : depth.end] = True

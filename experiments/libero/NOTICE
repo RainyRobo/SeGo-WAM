@@ -1,0 +1,7 @@
+LIBERO simulator and saved initial states retain upstream licenses.
+The ordinary LIBERO and LIBERO+ sources/assets are external read-only inputs
+and are not redistributed by this adapter. robosuite quaternion conversion
+is derived from ARISE-Initiative/robosuite under its MIT license.
+The LIBERO+ motion-blur adapter retains the upstream blur parameters and
+sampling; it handles grayscale and color PNG output from ImageMagick.
+The wam-client transport retains its adjacent Apache-2.0 attribution.

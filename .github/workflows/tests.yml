@@ -31,3 +31,14 @@ jobs:
         run: uvx pre-commit run --all-files
       - name: Build distributions
         run: uv build --out-dir /tmp/sego-dist
+      - name: Verify installed configs and licenses
+        run: |
+          target=$(mktemp -d)
+          uv pip install --no-deps --target "$target" /tmp/sego-dist/*.whl
+          share="$target/share/sego-wam"
+          for config in configs/*.yaml; do
+            cmp "$config" "$share/$config"
+          done
+          for file in NOTICE third_party/FastWAM-MIT.txt third_party/dinov3/LICENSE.md; do
+            cmp "$file" "$share/licenses/$(basename "$file")"
+          done

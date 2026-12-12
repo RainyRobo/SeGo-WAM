@@ -5,13 +5,18 @@ from omegaconf import OmegaConf
 
 ROOT = Path(__file__).resolve().parents[2]
 
+def config_path(filename):
+    """Find a shipped config in a source checkout or an installed distribution."""
+    candidates = (
+        ROOT / "configs" / filename,
+        Path(__file__).resolve().parents[1] / "share/sego-wam/configs" / filename,
+        Path(sysconfig.get_path("data")) / "share/sego-wam/configs" / filename,
+    )
+    return next((path for path in candidates if path.is_file()), candidates[-1])
+
+
 def load_config(path=None, overrides=()):
-    default = ROOT / "configs/default.yaml"
-    if not default.is_file():
-        candidates = [Path(__file__).resolve().parents[1] / "share/sego-wam/configs/default.yaml",
-                      Path(sysconfig.get_path("data")) / "share/sego-wam/configs/default.yaml"]
-        default = next((p for p in candidates if p.is_file()), candidates[-1])
-    path = Path(path or default).resolve()
+    path = Path(path or config_path("default.yaml")).resolve()
     cfg = OmegaConf.load(path)
     for section in ("model", "data", "training"):
         field = section + "_file"

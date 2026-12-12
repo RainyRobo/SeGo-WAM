@@ -55,7 +55,7 @@ include = ["wam*", "dinov3*"]
 
 [tool.setuptools.data-files]
 "share/sego-wam/configs" = ["configs/*.yaml"]
-"share/sego-wam/licenses" = ["NOTICE", "licenses/*.txt", "third_party/dinov3/LICENSE.md"]
+"share/sego-wam/licenses" = ["NOTICE", "third_party/FastWAM-MIT.txt", "third_party/dinov3/LICENSE.md"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

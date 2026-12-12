@@ -69,9 +69,12 @@ def depth_vae_frame(depth_by_view, *, view_layout="robotwin_t", preprocess=None,
         frames[key] = F.interpolate(
             value[:, None], size=size, mode="bilinear", align_corners=False
         )
-    mosaic = torch.cat(
-        (frames["high"], torch.cat((frames["left"], frames["right"]), dim=-1)), dim=-2
-    )
+    if layout.name == "libero_horizontal":
+        mosaic = torch.cat([frames[key] for key in layout.view_keys], dim=-1)
+    else:
+        mosaic = torch.cat(
+            (frames["high"], torch.cat((frames["left"], frames["right"]), dim=-1)), dim=-2
+        )
     return mosaic.permute(1, 0, 2, 3).contiguous()
 
 

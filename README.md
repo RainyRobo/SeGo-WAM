@@ -13,74 +13,55 @@ Yu Liu<sup>1,2</sup>, Jialiang Zhang<sup>1</sup>, Haitao Lin<sup>2</sup>, Ziyi C
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat" alt="License: MIT"></a>
 </p>
 
+[Installation](#installation) · [Inference](#inference) · [Training](#training) · [Evaluation](#evaluation) · [Code guide](.github/CONTRIBUTING.md#code-guide)
+
 </div>
 
 <p align="center">
   <img src="docs/assets/teaser.png" alt="SeGo-WAM: semantic and geometric futures for robot actions, with RGB prediction used only during training" width="100%">
 </p>
 
-## News
-
-- **[December 2026]** 🤗 Happy to bring SeGo-WAM to the [LeRobot](https://huggingface.co/docs/lerobot/main/third_party_policies) community! Our [policy plugin](https://github.com/RainyRobo/lerobot_policy_segowam) is now available for inference and fine-tuning.
-
 ## Overview
 
 **SeGo-WAM** is a world action model that jointly predicts **semantic (DINOv3) and geometric (depth) futures alongside robot actions**. A shared Video Transformer models the world streams, while an independent Action Transformer attends only to depth and semantic tokens. RGB prediction provides auxiliary supervision during training and is skipped at inference.
 
+## News
+
+**December 2026** · The [SeGo-WAM plugin](https://github.com/RainyRobo/lerobot_policy_segowam) now supports inference and fine-tuning in [LeRobot](https://huggingface.co/docs/lerobot/main/third_party_policies).
+
 ## Models
 
-| Model | Training data | Download |
-| --- | --- | --- |
-| RoboTwin-Clean2Random | 50 RoboTwin tasks, clean demos | [RoboTwin](https://huggingface.co/RainyBot/SeGo-WAM/tree/main/RoboTwin) |
-| RoboTwin-Full | 50 RoboTwin tasks, clean + randomized demos | [RoboTwin-Full](https://huggingface.co/RainyBot/SeGo-WAM/tree/main/RoboTwin-Full) |
-
-Each package contains `model.safetensors`, `statistics.json` and `tokenizer/`. The depth VAE is downloaded separately from [PrismWAM](https://huggingface.co/THUSI-Lab/PrismWAM).
+| Checkpoint | Training data | Action chunk | Run |
+| --- | --- | --- | --- |
+| [RoboTwin-Clean2Random](https://huggingface.co/RainyBot/SeGo-WAM/tree/main/RoboTwin) | 50 tasks, clean demos | `32 × 14` | [Quick start](#inference) |
+| [RoboTwin-Full](https://huggingface.co/RainyBot/SeGo-WAM/tree/main/RoboTwin-Full) | 50 tasks, clean and randomized demos | `32 × 14` | [Server](docs/inference.md#robotwin-full) |
+| [LIBERO](https://huggingface.co/RainyBot/SeGo-WAM/tree/main/LIBERO) | Four LIBERO suites, RGB-D demos | `32 × 7` | [Batched server](docs/inference.md#libero) |
 
 ## Installation
 
-Linux, NVIDIA GPU, Python 3.10, PyTorch 2.7.1 / CUDA 12.8. Install [uv](https://docs.astral.sh/uv/), then:
+Use Linux with an NVIDIA GPU, Python 3.10 and [uv](https://docs.astral.sh/uv/). The lockfile pins PyTorch 2.7.1 with CUDA 12.8.
 
 ```bash
 git clone https://github.com/RainyRobo/SeGo-WAM.git
 cd SeGo-WAM
-uv sync --locked --extra server                 # inference
-uv sync --locked --extra train --extra server   # training
+uv sync --locked --extra server
 ```
 
-Alternatively, build the GPU container for inference and training:
-
-```bash
-docker build -t segowam:local .
-```
-
-See [Docker quick start](docs/docker.md) for GPU selection, persistent weights/cache,
-and training commands. RoboTwin simulation runs separately.
+For training, run `uv sync --locked --extra train --extra server`. For Docker, run `docker build -t segowam:local .` and follow the [container guide](docs/docker.md).
 
 ## Inference
+
+Start the RoboTwin-Clean2Random server on the local machine.
 
 ```bash
 uv run --locked --extra server python scripts/serve_policy.py --host 127.0.0.1 --port 8000
 ```
 
-On first launch this downloads RoboTwin-Clean2Random to `weights/RoboTwin`. For RoboTwin-Full:
-
-```bash
-uv run --locked python scripts/download_assets.py inference --model robotwin-full
-uv run --locked --extra server python scripts/serve_policy.py --bundle weights/RoboTwin-Full --host 127.0.0.1 --port 8000
-```
-
-The server takes three-camera RGB-D, a 14-D joint state and an instruction, and returns `32 × 14` actions. It has no authentication; use `--host 0.0.0.0` only on a trusted network. A lightweight client is provided in [`packages/wam-client`](packages/wam-client). Python usage:
-
-```python
-from wam.policies.robotwin import RobotwinPolicy
-
-policy = RobotwinPolicy("weights/RoboTwin", device="cuda")
-actions = policy.infer(observation)["actions"]
-```
+The first launch downloads the model to `weights/RoboTwin` and loads the [PrismWAM depth VAE](https://huggingface.co/THUSI-Lab/PrismWAM) separately. Connect with [wam-client](packages/wam-client) or use the [Python policy](docs/inference.md#python-api). The server has no authentication. Only expose it on a trusted network.
 
 ## Training
 
-Prepare the [Flex-π RoboTwin RGB-D data](docs/training.md#data), then:
+Prepare the [RoboTwin RGB-D data](docs/training.md#data), then launch the default eight-GPU recipe.
 
 ```bash
 uv run --locked python scripts/download_assets.py training --bundle weights/RoboTwin --output assets
@@ -88,19 +69,14 @@ uv run --locked --extra train accelerate launch --config_file configs/accelerate
   --data-root /path/to/robotwin_dataset --output outputs/train/robotwin
 ```
 
-Settings live in [`configs/`](configs). See [docs/training.md](docs/training.md) for the dataset format, overrides and resumption.
+See [configuration and overrides](docs/training.md#launch), [resuming a run](docs/training.md#checkpoints) and [LIBERO training](docs/training.md#libero-training).
 
 ## Evaluation
 
-RoboTwin 2.0 is a submodule in `third_party/RoboTwin`. With a model server running:
-
-```bash
-bash scripts/setup_robotwin.sh
-source experiments/robotwin/environment/.venv/bin/activate
-python experiments/robotwin/eval/run_eval.py --server ws://model-host:8000 --output outputs/eval/robotwin/run01
-```
-
-This runs 50 tasks × {clean, randomized} × 100 fixed episodes. See [docs/evaluation.md](docs/evaluation.md) for parallel runs, resumption and reporting.
+| Benchmark | Simulator setup | Run and report |
+| --- | --- | --- |
+| RoboTwin 2.0 | [Install the submodule and assets](docs/evaluation.md#setup) | [Connect to a running server](docs/evaluation.md#run) · [Report results](docs/evaluation.md#report) |
+| LIBERO / LIBERO+ | [Install the isolated environments](docs/evaluation.md#setup-1) | [Launch servers and workers together](docs/evaluation.md#run-1) |
 
 ## Citation
 
@@ -116,4 +92,4 @@ This runs 50 tasks × {clean, randomized} × 100 fixed episodes. See [docs/evalu
 
 ## License
 
-MIT. Third-party components keep their own licenses; see [NOTICE](NOTICE).
+SeGo-WAM uses the [MIT License](LICENSE). See [NOTICE](NOTICE) for third-party licenses.

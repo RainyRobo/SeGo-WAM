@@ -10,8 +10,6 @@ its settings are supplied by the inference configuration.
 
 from __future__ import annotations
 
-from typing import Dict, Optional
-
 import torch
 import torch.nn.functional as F
 
@@ -28,47 +26,47 @@ class DenoiseStepCache:
 
     def reset(self) -> None:
         """Forget predictions; call at the start of every sampling run."""
-        self._prev: Optional[Dict[str, torch.Tensor]] = None
-        self._last: Optional[Dict[str, Optional[torch.Tensor]]] = None
-        self._consecutive = 0
+        self._last = None
+        self._skips_left = None
 
-    @staticmethod
-    def _signature(preds) -> Dict[str, torch.Tensor]:
-        return {
-            key: preds[key].detach().flatten().float()
-            for key in COMPARED_KEYS
-            if preds.get(key) is not None
-        }
+    def predict_batch(self, compute, batch_size):
+        """Compute only rows that need fresh predictions; return all rows in order."""
+        self.total_steps += batch_size
+        if self._skips_left is None:
+            self._skips_left = [0] * batch_size
+        rows = [i for i, remaining in enumerate(self._skips_left) if remaining == 0]
+        self.total_skips += batch_size - len(rows)
+        self._skips_left = [max(remaining - 1, 0) for remaining in self._skips_left]
+        if not rows:
+            return self._last
 
-    def _stable(self) -> bool:
-        if (
-            self._prev is None
-            or self._last is None
-            or self._consecutive >= self.max_skips
-        ):
-            return False
-        last = self._signature(self._last)
-        if last.keys() != self._prev.keys():
-            return False
-        for key, current in last.items():
-            if (
-                F.cosine_similarity(
-                    self._prev[key].unsqueeze(0), current.unsqueeze(0)
-                ).item()
-                < self.cosine_threshold
-            ):
-                return False
-        return True
+        all_rows = len(rows) == batch_size
+        selection = None if all_rows else torch.tensor(rows, device=next(
+            value.device for value in self._last.values() if value is not None
+        ))
+        fresh = compute(selection)
+        if self._last is not None:
+            keys = [k for k in COMPARED_KEYS if fresh.get(k) is not None]
+            if keys and keys == [k for k in COMPARED_KEYS if self._last.get(k) is not None]:
+                similarities = []
+                for key in keys:
+                    previous = self._last[key] if all_rows else self._last[key][selection]
+                    previous = previous.reshape(len(rows), -1).float()
+                    current = fresh[key].reshape(len(rows), -1).float()
+                    similarities.append(F.cosine_similarity(previous, current, dim=1))
+                stable = (torch.stack(similarities) >= self.cosine_threshold).all(dim=0)
+                for row, reusable in zip(rows, stable.tolist()):
+                    if reusable:
+                        self._skips_left[row] = self.max_skips
+
+        if all_rows:
+            self._last = fresh
+        else:
+            self._last = {
+                key: self._last[key].index_copy(0, selection, value) if value is not None else None
+                for key, value in fresh.items()
+            }
+        return self._last
 
     def predict(self, compute):
-        """Return `compute()`'s predictions, or the latest ones when stable."""
-        self.total_steps += 1
-        if self._stable():
-            self._consecutive += 1
-            self.total_skips += 1
-            return self._last
-        preds = compute()
-        self._prev = self._signature(self._last) if self._last is not None else None
-        self._last = preds
-        self._consecutive = 0
-        return preds
+        return self.predict_batch(lambda rows: compute(), 1)

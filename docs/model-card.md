@@ -17,8 +17,9 @@ Checkpoints for [SeGo-WAM](https://github.com/RainyRobo/SeGo-WAM), a world actio
 | --- | --- |
 | `RoboTwin/` | RoboTwin, 50 tasks, clean demos (Clean2Random) |
 | `RoboTwin-Full/` | RoboTwin, 50 tasks, clean + randomized demos |
+| `LIBERO/` | LIBERO, four suites, RGB-D demos |
 
-Each package contains `model.safetensors`, `statistics.json` and `tokenizer/`. The depth VAE is downloaded separately from [PrismWAM](https://huggingface.co/THUSI-Lab/PrismWAM). RoboTwin takes three-camera RGB-D, a 14-D joint state and an instruction, and returns 32 × 14 joint actions.
+Each package contains `model.safetensors`, `statistics.json` and `tokenizer/`. The depth VAE is downloaded separately from [PrismWAM](https://huggingface.co/THUSI-Lab/PrismWAM). RoboTwin takes three-camera RGB-D, a 14-D joint state and an instruction, and returns 32 × 14 joint actions. LIBERO takes two 224×224 RGB-D cameras (tiled horizontally), an 8-D end-effector state and an instruction, and returns 32 × 7 actions.
 
 ## Usage
 

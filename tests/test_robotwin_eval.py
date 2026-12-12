@@ -475,9 +475,13 @@ def test_server_cli_uses_config_defaults_and_accepts_explicit_overrides(monkeypa
     monkeypatch.setattr(download_assets, "validate_bundle", lambda path: path)
     import wam.config
     monkeypatch.setattr(wam.config, "load_config", lambda *args: {})
+    (tmp_path / "model.safetensors").write_bytes(b"model")
+    (tmp_path / "statistics.json").write_text("{}")
+    (tmp_path / "tokenizer").mkdir()
     module.main(["--bundle", str(tmp_path), "--device", "cpu", "--port", "8050"])
     assert calls["policy"] == {"device": "cpu"}
     assert calls["server"]["port"] == 8050 and calls["started"] is True
+    assert len(calls["server"]["identity"]["model_sha256"]) == 64
     module.main(["--bundle", str(tmp_path), "--config", str(tmp_path / "config.yaml"),
                  "--num-inference-steps", "10", "--seed", "42", "--step-cache", "{}"])
     assert calls["policy"] == {"device": "cuda", "config": tmp_path / "config.yaml",
@@ -491,12 +495,12 @@ def test_server_downloads_only_missing_published_package(monkeypatch, tmp_path, 
     monkeypatch.chdir(tmp_path)
     downloads, loaded = [], []
     tokenizer = ("special_tokens_map.json", "spiece.model", "tokenizer.json", "tokenizer_config.json")
-    if package in ("partial", "present"):
+    if package in ("partial", "present", "custom"):
         files = ["model.safetensors"]
-        if package == "present":
+        if package in ("present", "custom"):
             files += ["statistics.json", *(f"tokenizer/{name}" for name in tokenizer)]
         for name in files:
-            path = tmp_path / "weights" / folder / name
+            path = tmp_path / ("custom" if package == "custom" else "weights") / folder / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(b"test")
     def download(output, revision="main", *, model):
@@ -517,8 +521,6 @@ def test_server_downloads_only_missing_published_package(monkeypatch, tmp_path, 
             pass
     import download_assets
     monkeypatch.setattr(download_assets, "download_bundle", download)
-    if package == "custom":
-        monkeypatch.setattr(download_assets, "validate_bundle", lambda path: path)
     monkeypatch.setitem(sys.modules, "wam.policies.robotwin", SimpleNamespace(RobotwinPolicy=Policy))
     monkeypatch.setitem(sys.modules, "wam.serving", SimpleNamespace(WebsocketPolicyServer=Server))
     spec = importlib.util.spec_from_file_location("sego_serve_cli", ROOT / "scripts/serve_policy.py")
@@ -526,7 +528,7 @@ def test_server_downloads_only_missing_published_package(monkeypatch, tmp_path, 
     spec.loader.exec_module(module)
     import wam.config
     monkeypatch.setattr(wam.config, "load_config", lambda *args: {})
-    selected = Path("custom/RoboTwin") if package == "custom" else Path("weights") / folder
+    selected = Path("custom" if package == "custom" else "weights") / folder
     module.main(["--bundle", str(selected)])
     assert downloads == ([Path("weights")] if package in ("missing", "partial") else [])
     assert loaded == [selected]
